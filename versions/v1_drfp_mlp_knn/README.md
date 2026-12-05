@@ -6,7 +6,7 @@ tags:
   - leak-curber
 ---
 
-# DRFP nearest-neighbour baseline — Leak-CURBER enzyme retrieval
+# DRFP nearest-neighbour baseline: Leak-CURBER enzyme retrieval
 
 Predicts a fully specified EC number from a reaction SMILES.
 
@@ -29,7 +29,7 @@ The blend weight was tuned on a held-out 8% slice of training. CPU only.
 | File | Purpose |
 |---|---|
 | `predict.py` | Entry point: `python /app/predict.py --input X.parquet --output Y.jsonl` |
-| `model.py` | Inference core — `Model().predict([rxn_smiles]) -> [[ec, ...]]` |
+| `model.py` | Inference core: `Model().predict([rxn_smiles]) -> [[ec, ...]]` |
 | `index_fp.npy` | Bit-packed DRFP fingerprints, 62,720 reactions (16 MB) |
 | `index_ec.npz` | EC numbers per reaction plus the 6,533-entry EC vocabulary |
 | `mlp.npz` | MLP weights, float16 (16 MB) |
