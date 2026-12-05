@@ -51,7 +51,7 @@ Same holdout, one member per classifier group:
 
 | | L4 | L3 | L2 | L1 |
 |---|---|---|---|---|
-| Morgan classifier (our v3 recipe) | 0.565 | 0.805 | 0.848 | 0.904 |
+| Morgan classifier (my v3 recipe) | 0.565 | 0.805 | 0.848 | 0.904 |
 | Morgan+DRFP classifier + L3 term | 0.571 | 0.820 | 0.862 | 0.905 |
 | dual encoder | 0.558 | 0.805 | 0.844 | 0.893 |
 | v4 blend (Morgan + DRFP classifiers, 2 duals) | 0.587 | 0.823 | 0.863 | 0.911 |
