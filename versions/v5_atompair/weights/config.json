@@ -1,0 +1,17 @@
+{
+  "arch": "v4",
+  "groups": {
+    "mlp_morgan": "mlp",
+    "mlp_drfp": "mlp",
+    "mlp_atompair": "mlp",
+    "dual": "dual"
+  },
+  "dual_weight": 0.4,
+  "a3": 0.25,
+  "holdout_valike": {
+    "L4": 0.5955,
+    "L3": 0.8239,
+    "L2": 0.8608,
+    "L1": 0.9093
+  }
+}

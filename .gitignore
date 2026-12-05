@@ -1,0 +1,19 @@
+# trained weights (too large for GitHub) - keep only the config files
+*.npz
+*.npy
+*.onnx
+*.bin
+*.pt
+
+# data and caches
+data/
+cache/
+*.parquet
+predictions*.jsonl
+output/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

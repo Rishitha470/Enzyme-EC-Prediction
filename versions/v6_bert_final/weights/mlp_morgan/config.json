@@ -1,0 +1,12 @@
+{
+  "knn_w": 0.4,
+  "a3": 0.25,
+  "a2": 0,
+  "a1": 0,
+  "knn_k": 10,
+  "knn_tau": 0.03,
+  "epochs": 20,
+  "rev_p": 0.3,
+  "normalize": true,
+  "drfp": false
+}

@@ -1,0 +1,5 @@
+numpy==2.4.4
+pandas==2.3.3
+pyarrow==23.0.1
+rdkit==2026.9.1
+tqdm==4.67.1

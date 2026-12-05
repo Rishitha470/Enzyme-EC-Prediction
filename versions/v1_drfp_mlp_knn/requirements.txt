@@ -1,0 +1,6 @@
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==18.1.0
+scipy==1.14.1
+rdkit==2025.3.3
+tqdm==4.67.1
