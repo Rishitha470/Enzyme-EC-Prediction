@@ -25,6 +25,8 @@ My final model is an ensemble of **18 neural networks**: fingerprint MLP classif
 
 New to chemistry or machine learning? The [glossary](#glossary) at the end explains every term.
 
+**Documentation:** the full project report ([PDF](docs/Leak_CURBER_Report.pdf)), a plain-language walkthrough ([REPORT.md](docs/REPORT.md)) and the complete experiment log with every setting and score ([EXPERIMENTS.md](docs/EXPERIMENTS.md)).
+
 ## Contents
 1. [Problem statement](#1-problem-statement)
 2. [Dataset](#2-dataset)
@@ -249,6 +251,7 @@ versions/
   v6_bert_final/          ← final model
   v7_reranker/
 experiments/              GNN and holdout evaluation scripts
+docs/                     project report (PDF), plain-language report, full experiment log
 ```
 
 Each version folder is a self-contained submission: `predict.py` (entry point), model code, `Dockerfile`, pinned `requirements.txt`, and the `weights/**/config.json` files holding every hyperparameter. **Trained weights (about 1.8 GB for v6) and the benchmark data are not included.**

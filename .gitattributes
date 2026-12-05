@@ -1,0 +1,6 @@
+# never convert line endings in binary files
+*.pdf binary
+*.png binary
+*.npz binary
+*.onnx binary
+*.parquet binary
